@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  justify-content: center;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #f5f7fa, #4DB596);
+  color: black;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header {
+  justify-content: start;
+  align-content: start;
+  font-size: 1.4em;
+}
+
+.home {
+  text-align: center;
+  justify-content: start;
+}
+.home h1 {
+  font-size: 3em;
+  font-weight: 600;
+  color: #3498db;
+  transition: transform 0.3s ease;
+}
+.home h1:hover {
+  transform: scale(1.05);
+}
+
+.about {
+  max-width: 600px;
+  text-align: center;
+  line-height: 1.6;
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px black;
+  justify-content: center;
+}
+.about p {
+  font-size: 1.1rem;
+  color: black;
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  justify-content: center;
+}
+.contact a {
+  text-decoration: none;
+  color: #3498db;
+  font-size: 1.2em;
+  border: 2px solid #3498db;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+.contact a:hover {
+  background-color: #3498db;
+  color: white;
+  transform: scale(1.05);
+}
+
+.foot {
+  position: fixed;
+  bottom: 3rem;
+  justify-content: center;
+  align-content: center;
+  display: flex;
+  font-size: 1.2em;
+}
+
+.nav {
+  position: fixed;
+  top: 3rem;
+  left: 2rem;
+  display: flex;
+  color: black;
+  font-size: 1.1rem;
+}
+
+.nav a {
+  text-decoration: none;
+  color: black;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  transition: background-color 0.3s, color 0.3s;
+}
+.nav a:hover {
+  background-color: rgb(105, 113, 121);
+  color: white;
+}/*# sourceMappingURL=main.css.map */

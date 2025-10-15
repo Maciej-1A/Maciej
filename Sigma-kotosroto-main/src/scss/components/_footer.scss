@@ -1,0 +1,9 @@
+@use '../core';
+.foot {
+  position: fixed;
+  bottom: 3rem;
+  justify-content: center;
+  align-content: center;
+  display: flex;
+  font-size: core.$font-size-4;
+}

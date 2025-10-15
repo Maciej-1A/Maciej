@@ -1,0 +1,16 @@
+@use '../core';
+.about {
+  max-width: 600px;
+  text-align: center;
+  line-height: 1.6;
+  background: core.$color5;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px core.$color4;
+  justify-content: center;
+
+  p {
+    font-size: 1.1rem;
+    color: core.$color4;
+  }
+}

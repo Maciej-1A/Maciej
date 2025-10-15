@@ -1,0 +1,17 @@
+@use "./core";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  justify-content: center;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, core.$color6, core.$color1);
+  color: core.$color4;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}

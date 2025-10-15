@@ -1,0 +1,24 @@
+@use '../core';
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  justify-content: center;
+
+  a {
+    text-decoration: none;
+    color: core.$color2;
+    font-size: core.$font-size-4;
+    border: 2px solid core.$color2;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background-color: core.$color2;
+      color: core.$color5;
+      transform: scale(1.05);
+    }
+  }
+}

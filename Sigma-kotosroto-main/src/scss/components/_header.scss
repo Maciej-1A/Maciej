@@ -1,0 +1,16 @@
+@use '../core';
+.header {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	z-index: 1000;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.header {
+ justify-content: start;
+ align-content: start;
+ font-size: core.$font-size-5;
+}
